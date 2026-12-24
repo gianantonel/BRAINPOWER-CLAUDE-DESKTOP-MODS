@@ -1,0 +1,13 @@
+{
+  "name": "brainpower-mods",
+  "owner": {
+    "name": "BrainPower"
+  },
+  "plugins": [
+    {
+      "name": "limite-5h",
+      "source": "./limite-5h",
+      "description": "Muestra el porcentaje usado del límite de 5 horas en el pie de la caja de texto"
+    }
+  ]
+}

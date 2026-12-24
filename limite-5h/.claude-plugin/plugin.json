@@ -1,0 +1,22 @@
+{
+  "name": "limite-5h",
+  "version": "0.2.0",
+  "description": "Muestra el porcentaje usado del límite de 5 horas en el pie de la caja de texto",
+  "author": {
+    "name": "BrainPower"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "theme": {
+      "type": "string",
+      "title": "Tema de colores",
+      "description": "dark: borde y número blancos sobre fondo oscuro. light: los mismos colores invertidos.",
+      "options": [
+        "dark",
+        "light"
+      ],
+      "default": "dark"
+    }
+  }
+}

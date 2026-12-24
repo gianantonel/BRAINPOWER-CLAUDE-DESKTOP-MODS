@@ -1,0 +1,12 @@
+# Tipos que genera Claude Code en cada PC: pueden listar conectores personales.
+.claude-plugin/types/
+tsconfig.json
+
+# Archivos locales
+.env*
+*.log
+*.bak*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
